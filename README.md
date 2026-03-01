@@ -1,6 +1,6 @@
 # Ivan Aquizu
 
-Frontend Developer focused on building clear and performant web interfaces.
+Frontend Developer building clear, performant web interfaces and interactive digital systems.
 
 ## Tech Stack
 
