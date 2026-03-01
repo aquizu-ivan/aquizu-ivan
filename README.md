@@ -4,13 +4,13 @@ Frontend Developer focused on building clear and performant web interfaces.
 
 ## Tech Stack
 
-React  
-Next.js  
-TypeScript  
-JavaScript  
-Tailwind  
-Web Performance  
-Accessibility (a11y)
+⚛️ React  
+▲ Next.js  
+🔷 TypeScript  
+🟨 JavaScript  
+🎨 Tailwind  
+⚡ Web Performance  
+♿ Accessibility (a11y)
 
 ## Selected Projects
 
